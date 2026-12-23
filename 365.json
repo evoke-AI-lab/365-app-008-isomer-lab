@@ -1,14 +1,30 @@
 {
-  "slug": "demo",
-  "name": { "zh-HK": "示範 App", "en": "Demo app" },
-  "tagline": { "zh-HK": "輸入一段文字，AI 逐字回應", "en": "Type something and the AI answers as it writes" },
-  "description": { "zh-HK": "365 App 範本的示範頁。", "en": "The demo page of the 365 app template." },
-  "audiences": ["teacher"],
-  "subjects": ["cross"],
-  "levels": ["primary", "secondary"],
-  "usesAi": true,
+  "slug": "isomer-lab",
+  "name": {
+    "zh-HK": "同一個分子？",
+    "en": "Isomer Lab"
+  },
+  "tagline": {
+    "zh-HK": "分子式相同，為甚麼其中一種物質在室溫下已呈氣態？",
+    "en": "How can compounds share a formula but have different boiling points?"
+  },
+  "description": {
+    "zh-HK": "轉動分子，改接碳鏈，對照結構和實驗數據。重播每次改接，找出看似不同的兩個模型是否相同。",
+    "en": "Rotate models, reconnect carbon chains and compare structures with physical data. Replay each step to test whether two models are the same."
+  },
+  "audiences": [
+    "teacher",
+    "student"
+  ],
+  "subjects": [
+    "stem"
+  ],
+  "levels": [
+    "secondary"
+  ],
+  "usesAi": false,
   "licence": "MIT",
-  "repoUrl": "https://github.com/evoke-AI-lab/365-app-template",
-  "author": "StarlingMind",
+  "repoUrl": "https://github.com/evoke-AI-lab/365-app-008-isomer-lab",
+  "author": "DD365",
   "screenshots": []
 }
