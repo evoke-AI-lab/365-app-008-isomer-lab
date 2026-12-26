@@ -26,5 +26,8 @@
   "licence": "MIT",
   "repoUrl": "https://github.com/evoke-AI-lab/365-app-008-isomer-lab",
   "author": "DD365",
-  "screenshots": []
+  "screenshots": [
+    "https://raw.githubusercontent.com/evoke-AI-lab/365-app-008-isomer-lab/main/catalogue/preview.webp"
+  ],
+  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-008-isomer-lab/main/catalogue/icon.png"
 }

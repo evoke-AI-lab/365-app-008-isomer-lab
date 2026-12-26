@@ -2,13 +2,14 @@
   "views": [
     {
       "key": "main",
-      "entry": "isomers/src/index.js",
+      "entry": "room/main-boot.mjs",
       "className": "index",
       "markup": "<div id=\"app\"></div><div role=\"status\" id=\"notice\" aria-live=\"polite\"></div><div id=\"paper\"></div>",
       "styles": [
         "isomers/src/index.css",
         "isomers/src/evidence.css",
-        "isomers/src/blackboard.css"
+        "isomers/src/blackboard.css",
+        "room/host.css"
       ],
       "constants": "main.json"
     }
