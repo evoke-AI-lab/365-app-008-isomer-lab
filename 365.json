@@ -29,5 +29,42 @@
   "screenshots": [
     "https://raw.githubusercontent.com/evoke-AI-lab/365-app-008-isomer-lab/main/catalogue/preview.webp"
   ],
-  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-008-isomer-lab/main/catalogue/icon.png"
+  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-008-isomer-lab/main/catalogue/icon.png",
+  "guide": {
+    "search": {
+      "zh-HK": [
+        "同分異構",
+        "結構式",
+        "分子模型",
+        "沸點",
+        "分子式",
+        "碳鏈",
+        "有機化學"
+      ],
+      "en": [
+        "isomers",
+        "structural formula",
+        "molecular model",
+        "boiling point",
+        "carbon chain",
+        "organic chemistry"
+      ]
+    },
+    "classroom": {
+      "zh-HK": "先展示兩個分子模型，請學生逐一點算原子，再畫出每個碳原子和哪些原子相連。請同伴只轉動其中一個模型，嘗試讓兩者重疊。\n\n再把碳鏈重新連接，逐步重播，指出哪一步改變了連接方式。請學生找出一項物性數據，說明為甚麼只知道分子式仍不足以辨認物質。",
+      "en": "Count the atoms in two models and sketch which atoms each carbon joins. Ask a partner to align the models by rotation alone.\n\nReconnect the carbon chain and replay the steps. Identify the first change in connectivity. Use one physical property from the data to explain why the molecular formula alone cannot identify the substance."
+    },
+    "faq": [
+      {
+        "question": {
+          "zh-HK": "轉動後外形不同，怎樣分辨是否同一個分子？",
+          "en": "How can we compare models that look different after rotation?"
+        },
+        "answer": {
+          "zh-HK": "先標記碳鏈和分支，再逐一配對相連的原子。轉動整個模型不會改變連接方式。若必須斷開再接駁才配對得到，請在圖上標出不同的鍵。",
+          "en": "Trace the chain and branches and match each bonded pair. Rotating the whole model preserves those connections. If a bond has to be broken and remade to match them, mark that bond on the sketch."
+        }
+      }
+    ]
+  }
 }
